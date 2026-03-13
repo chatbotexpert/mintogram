@@ -1,0 +1,27 @@
+node_modules/
+dist/
+build/
+.env
+.env.local
+*.env
+
+# Hardhat
+contracts/artifacts/
+contracts/cache/
+contracts/deployments/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Google Cloud
+*.json.key
+service-account*.json
